@@ -1,0 +1,32 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.10.22, pytest-9.2.0, pluggy-1.7.0 -- /Users/tselmuunzaya/labs/lab14-ai-qa/venv/bin/python3.10
+cachedir: .pytest_cache
+rootdir: /Users/tselmuunzaya/labs/lab14-ai-qa
+configfile: pyproject.toml
+collecting ... collected 23 items
+
+tests_ai_code_only/test_validators_code_only.py::test_is_valid_email[user@gmail.com-True] PASSED [  4%]
+tests_ai_code_only/test_validators_code_only.py::test_is_valid_email[test@yahoo.com-True] PASSED [  8%]
+tests_ai_code_only/test_validators_code_only.py::test_is_valid_email[user@test.com-False] PASSED [ 13%]
+tests_ai_code_only/test_validators_code_only.py::test_is_valid_email[admin@test.com-False] PASSED [ 17%]
+tests_ai_code_only/test_validators_code_only.py::test_is_valid_email[invalidemail.com-False] PASSED [ 21%]
+tests_ai_code_only/test_validators_code_only.py::test_is_valid_email[-False] PASSED [ 26%]
+tests_ai_code_only/test_validators_code_only.py::test_is_valid_email[@gmail.com-True] PASSED [ 30%]
+tests_ai_code_only/test_validators_code_only.py::test_is_valid_email[user@-True] PASSED [ 34%]
+tests_ai_code_only/test_validators_code_only.py::test_is_valid_email[user@test.org-True] PASSED [ 39%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength[abc12345-strong] PASSED [ 43%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength[password1-strong] PASSED [ 47%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength[abcdefgh-medium] PASSED [ 52%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength[12345678-medium] PASSED [ 56%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength[abc123-weak] PASSED [ 60%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength[1234567-weak] PASSED [ 65%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength[-weak] PASSED [ 69%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength[ABCDEFGH-medium] PASSED [ 73%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength[Abc123!@-strong] PASSED [ 78%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength[1234567a-strong] PASSED [ 82%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength_boundary[abc1234-weak] PASSED [ 86%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength_boundary[abc12345-strong] PASSED [ 91%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength_boundary[abcdefgh-medium] PASSED [ 95%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength_boundary[12345678-medium] PASSED [100%]
+
+============================== 23 passed in 0.01s ==============================
