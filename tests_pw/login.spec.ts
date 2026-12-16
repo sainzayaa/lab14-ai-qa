@@ -16,3 +16,15 @@ test(`id локатор — ${DEMO}`, async ({ page }) => {
 
 // TODO Ажил 3: AI-ийн санал болгосон (self-healing) локатортой тест
 // TODO Ажил 3: getByRole('button', { name: 'Нэвтрэх' }) семантик локатортой тест
+
+// Ажил 3: AI-ийн (Claude Sonnet 5) санал болгосон self-healing локатор, өөрчлөлтгүй
+test(`self-healing AI локатор — ${DEMO}`, async ({ page }) => {
+  await page.goto(pageUrl(DEMO));
+  await page.getByRole('button', { name: 'Нэвтрэх', exact: true }).click();
+});
+
+// Ажил 3: семантик локатор (даалгаврын заасан)
+test(`семантик локатор — ${DEMO}`, async ({ page }) => {
+  await page.goto(pageUrl(DEMO));
+  await page.getByRole('button', { name: 'Нэвтрэх' }).click();
+});
