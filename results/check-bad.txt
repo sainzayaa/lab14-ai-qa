@@ -1,0 +1,7 @@
+Мөрийн тоо: 8
+Мөр 6: country хоосон
+Мөр 3: email=saruul.ganbold@ .example.org — формат буруу
+Мөр 2, 5: anar.batbayar@example.com давхардсан
+Мөр 3: age=200 — мужаас гадуур
+Мөр 7: age=abc — тоо биш
+Нийт асуудал: 5
